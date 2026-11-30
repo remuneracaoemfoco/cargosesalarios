@@ -314,6 +314,10 @@ footer a{color:var(--mut);text-decoration:underline}
 .stats.six b{font-size:17px;line-height:1.2;margin-bottom:5px}
 .stats.six div{font-weight:500}
 .stats.six{gap:12px}
+
+/* aviso abaixo do video (30/11): some quando a Vturb libera o conteudo oculto */
+.avisovid{max-width:400px;margin:16px auto 0;background:rgba(240,168,24,.12);border:1px solid rgba(240,168,24,.55);border-radius:12px;padding:13px 16px;text-align:center;font-size:14.5px;font-weight:600;line-height:1.5;color:var(--text);text-wrap:balance}
+.avisovid b{color:var(--gold2);font-weight:800}
 </style>
 <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
 <link rel="preload" href="https://scripts.converteai.net/6d2e66d0-7c52-4ee6-a805-487adcad3f6a/players/6ae0ad22c7321bec2b3b7ec6/v4/player.js" as="script">
@@ -362,6 +366,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h1>RH, se você quer ganhar mais: <em>PARE de se matar de trabalhar AGORA!</em></h1>
   <p class="sub">Descubra o que realmente <b>aumenta seu valor no RH.</b></p>
   <vturb-smartplayer id="vid-6ae0ad22c7321bec2b3b7ec6" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/6d2e66d0-7c52-4ee6-a805-487adcad3f6a/players/6ae0ad22c7321bec2b3b7ec6/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+  <p class="avisovid" id="avisovid">Ao final do vídeo, as demais informações serão liberadas automaticamente nesta página. <b>Não saia desta página!</b></p>
+  <script>
+  (function(){
+   var av=document.getElementById('avisovid');
+   function liberado(){var l=document.querySelectorAll('.liberar-pitch');for(var i=0;i<l.length;i++){if(l[i].style.display!=='none'){return true}}return false}
+   function checa(){if(av&&liberado()){av.style.display='none';return true}return false}
+   function init(){
+    if(checa())return;
+    if(window.MutationObserver){var mo=new MutationObserver(function(){if(checa())mo.disconnect()});var l=document.querySelectorAll('.liberar-pitch');for(var i=0;i<l.length;i++){mo.observe(l[i],{attributes:true,attributeFilter:['style','class']})}}
+    else{var t=setInterval(function(){if(checa())clearInterval(t)},500)}
+   }
+   if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init)}else{init()}
+  })();
+  </script>
   <div class="ctawrap liberar-pitch" style="display:none"><a class="cta" href="https://pay.assiny.com.br/75ca15/node/6LiYmi" data-fcs-acao="comprar" data-fcs-btn="topo" target="_blank" rel="noopener">CLIQUE AQUI E LIBERE AGORA SEU ACESSO <svg class="i"><use href="#arrow"/></svg></a></div>
  </div>
 </section>

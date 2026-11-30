@@ -399,6 +399,29 @@ body.pitch .prerel{display:none}
 .wafab svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
 #ck.on~.wafab{bottom:92px}
 @media(max-width:520px){.wafab{padding:14px;right:14px;bottom:14px}.wafab span{display:none}#ck.on~.wafab{bottom:150px}}
+
+/* ===== pg02: entregas com selo "Já é seu!" ===== */
+.entregas{max-width:520px;margin:28px auto 0;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);text-align:left}
+.entregas .top{background:#fff;color:var(--ink);padding:22px 22px 10px}
+.entregas .ttl{text-align:center;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:6px;text-wrap:balance}
+.er{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #e5e9e6;font-size:15px;font-weight:600}
+.er .nm{display:flex;gap:10px;align-items:flex-start;min-width:0}
+.er .nm>svg{color:var(--green);font-size:16px;margin-top:4px}
+.er s{color:#707a74;white-space:nowrap;font-size:14px;font-weight:600}
+.er b.ines{white-space:nowrap;font-weight:900}
+.seal2{display:inline-flex;align-items:center;gap:5px;flex:none;background:var(--green);color:var(--mint);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px 3px 8px;border-radius:999px;font-style:normal}
+.seal2 svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.er.novo{background:#fff8dc;margin:0 -22px;padding:14px 22px;border-bottom:1px solid #f0e3a8}
+.er.novo .nm>svg{color:#b57c08}
+.novotag{display:inline-block;margin-top:5px;background:var(--orange);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;font-style:normal}
+.er.novo s{color:#8a7a2a}
+.entregas .sep2{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#b57c08;margin:16px 0 2px}
+.entregas .bot{background:linear-gradient(180deg,var(--green),var(--green2));padding:26px 22px 30px;text-align:center}
+.entregas .from{font-size:15px;color:#cfe0d6}
+.entregas .por{font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin:6px 0}
+.entregas .price{white-space:nowrap;font-size:clamp(30px,8vw,42px);font-weight:900;color:#fff;line-height:1.1}
+.entregas .cash{font-weight:600;color:#cfe0d6;margin-bottom:14px}
+.entregas .btns{margin-top:12px}
 </style>
 <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
 <link rel="preload" href="https://scripts.converteai.net/6d2e66d0-7c52-4ee6-a805-487adcad3f6a/players/6ae0ad90141cd6c43912b820/v4/player.js" as="script">
@@ -442,14 +465,32 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <div class="in">
   <vturb-smartplayer id="vid-6ae0ad90141cd6c43912b820" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/6d2e66d0-7c52-4ee6-a805-487adcad3f6a/players/6ae0ad90141cd6c43912b820/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
 
-  <div class="btns">
-   <div id='818936'></div>
-  <script>
-    (function() {
-      var bannerTopScript=document.createElement("script");bannerTopScript.type="text/javascript",bannerTopScript.src="https://tracker.assiny.com.br/iframeBannerTop.min.js",document.head.appendChild(bannerTopScript);var iframeResizerScript=document.createElement("script");iframeResizerScript.type="text/javascript",iframeResizerScript.src="https://tracker.assiny.com.br/iframeResizer.min.js",document.head.appendChild(iframeResizerScript),iframeResizerScript.onload=function(){var e=document.createElement("script");e.type="text/javascript",e.src="https://tracker.assiny.com.br/oneClickBuyV2.min.js",document.head.appendChild(e),e.onload=function(){createOneClickBuy("818936","https://pay.assiny.com.br/75ca15/node/818936/one-click",function(){iFrameResize({log:!0,checkOrigin:!1,heightCalculationMethod:"max",resizedCallback:function(e){document.getElementById(e.iframe.id).style.overflow="hidden"}},"#iFrame818936")})}};
-    })();
-  </script>
+  <div class="entregas">
+  <div class="top">
+   <div class="ttl">Tudo o que você já tem e o que se soma no VIP 6 meses</div>
+   <div class="er"><div class="nm"><svg class="i"><use href="#check"/></svg><span>Formação em Cargos e Salários</span></div><em class="seal2"><svg viewBox="0 0 24 24"><use href="#check"/></svg>Já é seu!</em></div>
+   <div class="er"><div class="nm"><svg class="i"><use href="#check"/></svg><span>ArquitetAI, disponível 24 horas</span></div><em class="seal2"><svg viewBox="0 0 24 24"><use href="#check"/></svg>Já é seu!</em></div>
+   <div class="er"><div class="nm"><svg class="i"><use href="#check"/></svg><span>Kit Implantação</span></div><em class="seal2"><svg viewBox="0 0 24 24"><use href="#check"/></svg>Já é seu!</em></div>
+   <div class="er"><div class="nm"><svg class="i"><use href="#check"/></svg><span>Biblioteca de Prompts</span></div><em class="seal2"><svg viewBox="0 0 24 24"><use href="#check"/></svg>Já é seu!</em></div>
+   <div class="er"><div class="nm"><svg class="i"><use href="#check"/></svg><span>Certificado de Conclusão</span></div><em class="seal2"><svg viewBox="0 0 24 24"><use href="#check"/></svg>Já é seu!</em></div>
+   <div class="sep2">Entregas exclusivas do VIP</div>
+   <div class="er novo"><div class="nm"><svg class="i"><use href="#check"/></svg><span>Envio de perguntas ilimitadas por 6 meses<br><em class="novotag">Novo no VIP</em></span></div><s>R$ 299,50</s></div>
+   <div class="er novo"><div class="nm"><svg class="i"><use href="#check"/></svg><span>6 sessões tira-dúvidas ao vivo no Zoom<br><em class="novotag">Novo no VIP</em></span></div><s>R$ 498,50</s></div>
+   <div class="er novo"><div class="nm"><svg class="i"><use href="#check"/></svg><span>Imersão Remuneração Estratégica 360º<br><em class="novotag">Novo no VIP</em></span></div><s>R$ 1.497,00</s></div>
   </div>
+  <div class="bot">
+   <div class="btns">
+      <div id='818936'></div>
+     <script>
+       (function() {
+         var bannerTopScript=document.createElement("script");bannerTopScript.type="text/javascript",bannerTopScript.src="https://tracker.assiny.com.br/iframeBannerTop.min.js",document.head.appendChild(bannerTopScript);var iframeResizerScript=document.createElement("script");iframeResizerScript.type="text/javascript",iframeResizerScript.src="https://tracker.assiny.com.br/iframeResizer.min.js",document.head.appendChild(iframeResizerScript),iframeResizerScript.onload=function(){var e=document.createElement("script");e.type="text/javascript",e.src="https://tracker.assiny.com.br/oneClickBuyV2.min.js",document.head.appendChild(e),e.onload=function(){createOneClickBuy("818936","https://pay.assiny.com.br/75ca15/node/818936/one-click",function(){iFrameResize({log:!0,checkOrigin:!1,heightCalculationMethod:"max",resizedCallback:function(e){document.getElementById(e.iframe.id).style.overflow="hidden"}},"#iFrame818936")})}};
+       })();
+     </script>
+     </div>
+  </div>
+</div>
+
+
  </div>
 </section>
 
