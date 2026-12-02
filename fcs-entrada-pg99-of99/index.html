@@ -24,14 +24,14 @@ code{background:#f2f2f2;padding:2px 5px;border-radius:4px}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NXXH6G42"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-<p class="tag">PAGINA DE TESTE DE FUNIL COM COMPRA REAL (valores de centavos). Sera descartada apos o teste.</p>
+<p class="tag">PAGINA DE TESTE DE FUNIL COM COMPRA REAL (valores de centavos). Sera descartada apos o teste. VERSAO 02/12: teste A/B da Vturb no lugar do player, para conferir o src.</p>
 <h1>Teste de entrada</h1>
 <p>Caminho: <code>/fcs-entrada-pg99-of99/</code></p>
-<!-- Vturb: player de TESTE (ENTRADA). Nao usar o video real aqui. -->
-<vturb-smartplayer id="vid-6acd786e6cde7bc69e6b930a" style="display: block; margin: 0 auto; width: 100%; "><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
-<script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/6d2e66d0-7c52-4ee6-a805-487adcad3f6a/players/6acd786e6cde7bc69e6b930a/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+<!-- Vturb 02/12: embed do teste A/B de TESTE (TESTE_AB_DANILO, ab-6acd7f7b12911135fd4eb94c; players TESTE_VTURB_UPSELL e TESTE_VTURB_DOWNSELL). Objetivo: ver se o src gravado pela Vturb leva o id do player sorteado ou o id do teste. Voltar ao arquivo de 2026-10-12 depois. -->
+<vturb-smartplayer id="ab-6acd7f7b12911135fd4eb94c" style="display: block; margin: 0 auto; width: 100%; "></vturb-smartplayer>
+<script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/6d2e66d0-7c52-4ee6-a805-487adcad3f6a/ab-test/6acd7f7b12911135fd4eb94c/player.js", s.async=!0,document.head.appendChild(s); </script>
 <!-- Link do checkout da entrada (Assiny). Manter data-fcs-acao="comprar". -->
-<!-- Vturb: oculto ate o pitch (180s). Botao Mostrar conteudo oculto, Class = liberar-pitch -->
-<a class="btn comprar liberar-pitch" style="display:none" href="https://pay.assiny.com.br/51562b/node/G2hs3O" data-fcs-acao="comprar">Comprar agora (teste)</a>
+<!-- 02/12: botao sempre visivel (os players do teste A/B nao tem o botao liberar-pitch). -->
+<a class="btn comprar" href="https://pay.assiny.com.br/51562b/node/G2hs3O" data-fcs-acao="comprar">Comprar agora (teste)</a>
 </body>
 </html>
